@@ -1,3 +1,3 @@
 # Request roadmap
-- [ ] Restore secure administrator-only reading of security logs and verify access rules.
-- [ ] Diagnose chat assistant failure (waiting for clarification: Lovable chat or website visitor chat).
+- [x] Restore secure administrator-only reading of security logs and verify access rules.
+- [ ] Diagnose Lovable editor chat failure — service status is operational; waiting for the user's exact error or symptom.
